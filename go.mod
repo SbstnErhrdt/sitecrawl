@@ -1,11 +1,11 @@
 module github.com/sbstn/sitecrawl
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/chromedp/chromedp v0.14.2
 	github.com/temoto/robotstxt v1.1.2
-	golang.org/x/net v0.50.0
+	golang.org/x/net v0.52.0
 )
 
 require (
@@ -15,6 +15,6 @@ require (
 	github.com/gobwas/httphead v0.1.0 // indirect
 	github.com/gobwas/pool v0.2.1 // indirect
 	github.com/gobwas/ws v1.4.0 // indirect
-	golang.org/x/sys v0.41.0 // indirect
-	golang.org/x/text v0.34.0 // indirect
+	golang.org/x/sys v0.42.0 // indirect
+	golang.org/x/text v0.35.0 // indirect
 )
